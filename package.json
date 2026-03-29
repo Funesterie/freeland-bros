@@ -1,0 +1,54 @@
+{
+  "name": "@funeste38/freeland-bros",
+  "version": "0.1.0",
+  "description": "Freeland Bros - cube diagnostics, runtime solving and RGBA projection layer on top of freeland and morphing.",
+  "author": "funeste38",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "node test/smoke.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jEFFLEZ/freeland-bros.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jEFFLEZ/freeland-bros/issues"
+  },
+  "homepage": "https://github.com/jEFFLEZ/freeland-bros#readme",
+  "keywords": [
+    "freeland",
+    "freeland-bros",
+    "morphing",
+    "rgba",
+    "rubik",
+    "diagnostic",
+    "compatibility",
+    "runtime",
+    "cube"
+  ],
+  "dependencies": {
+    "@funeste38/morphing": "^0.1.5",
+    "freeland": "^0.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
